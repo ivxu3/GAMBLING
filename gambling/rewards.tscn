@@ -11,12 +11,13 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_et3vo")
 
-[node name="Return Button" type="Button" parent="." unique_id=1844052787]
-layout_mode = 1
-offset_left = 16.0
-offset_top = 16.0
-offset_right = 132.0
-offset_bottom = 59.0
+[node name="Return Button" type="Button" parent="." unique_id=103362821]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 32.0
+offset_right = 148.0
+offset_bottom = 75.0
+scale = Vector2(2, 2)
 text = "Return"
 
 [connection signal="pressed" from="Return Button" to="." method="_on_return_button_pressed"]
