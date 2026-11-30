@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://crlv6ykp6qxur"]
 
-[ext_resource type="Script" uid="uid://ir3s5qnivspn" path="res://menu.gd" id="1_lti8b"]
+[ext_resource type="Script" uid="uid://ir3s5qnivspn" path="res://scenes/scripts/menu.gd" id="1_lti8b"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_vsb4k"]
 font_size = 96

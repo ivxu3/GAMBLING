@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bmiraxu4od57d"]
+
+[ext_resource type="Script" uid="uid://ekex3d6cqh3x" path="res://scenes/scripts/random.gd" id="1_2e35y"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_dugwi"]
+font_size = 80
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+shadow_color = Color(0, 0, 0, 1)
+
+[node name="random" type="Node2D" unique_id=345428386]
+script = ExtResource("1_2e35y")
+
+[node name="temp" type="Button" parent="." unique_id=170316949]
+offset_left = 800.0
+offset_top = 380.0
+offset_right = 1120.0
+offset_bottom = 700.0
+theme_override_font_sizes/font_size = 80
+text = "TEMP"
+
+[node name="Label" type="Label" parent="." unique_id=1336368164]
+offset_left = 854.0
+offset_top = 186.0
+offset_right = 1058.0
+offset_bottom = 296.0
+text = "temp"
+label_settings = SubResource("LabelSettings_dugwi")
+
+[connection signal="pressed" from="temp" to="." method="_on_button_pressed"]

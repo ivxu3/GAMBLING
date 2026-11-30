@@ -1,5 +1,7 @@
 extends Node2D
 
+@onready var label: Label = $Label
+
 # Assigns a rarity tier a number. A higher number means it is more common.
 var rarities = {"Common": 1410,
 				"Rare": 470,
@@ -12,8 +14,9 @@ var rng = RandomNumberGenerator.new()
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	for n in 100:
-		print(get_rarity())
+	var roll_result = get_rarity()
+	if label:
+		label.text = str(roll_result)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
@@ -37,3 +40,6 @@ func get_rarity():
 		if item <= rarities[n]:
 			return n
 		item -= rarities[n]
+
+func _on_button_pressed() -> void:
+	get_tree().change_scene_to_file("res://scenes/rolling_screen.tscn")
