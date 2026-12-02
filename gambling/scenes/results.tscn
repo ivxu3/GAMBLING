@@ -22,13 +22,17 @@
 [ext_resource type="Texture2D" uid="uid://tyntlh7neyol" path="res://sprites/temp18.png" id="19_scv4v"]
 [ext_resource type="Texture2D" uid="uid://bybgc8v1xtlao" path="res://sprites/temp19.png" id="20_nuanw"]
 [ext_resource type="Texture2D" uid="uid://bclscgcrc07hd" path="res://sprites/temp20.png" id="21_0qsfx"]
+[ext_resource type="Texture2D" uid="uid://qsxe8eml66p" path="res://sprites/hellokitty_C.png" id="23_lkpjo"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_lkpjo"]
+font_size = 64
 
 [sub_resource type="Animation" id="Animation_njjtt"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/path = NodePath("Animation:texture")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -43,7 +47,7 @@ resource_name = "temp"
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/path = NodePath("Animation:texture")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -59,13 +63,6 @@ _data = {
 &"temp": SubResource("Animation_6nprj")
 }
 
-[sub_resource type="LabelSettings" id="LabelSettings_qcv7r"]
-font_size = 96
-outline_size = 5
-outline_color = Color(0, 0, 0, 1)
-shadow_size = 5
-shadow_color = Color(0, 0, 0, 1)
-
 [node name="Results Screen" type="Control" unique_id=1735290892]
 layout_mode = 3
 anchors_preset = 15
@@ -74,15 +71,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_qcv7r")
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=787190442]
-visible = false
-position = Vector2(960, 540)
-scale = Vector2(6, 6)
-texture = ExtResource("1_modre")
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1454091220]
-libraries/ = SubResource("AnimationLibrary_q6dpp")
 
 [node name="Return Button" type="Button" parent="." unique_id=1940010541]
 layout_mode = 0
@@ -93,22 +81,33 @@ offset_bottom = 75.0
 scale = Vector2(2, 2)
 text = "Return"
 
-[node name="Label" type="Label" parent="." unique_id=155730745]
+[node name="Roll Result" type="Sprite2D" parent="." unique_id=466158274]
+position = Vector2(960, 540)
+texture = ExtResource("23_lkpjo")
+
+[node name="Label" type="Label" parent="." unique_id=1642728360]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -456.0
-offset_top = -66.0
-offset_right = 456.0
-offset_bottom = 66.0
+offset_left = -43.5
+offset_top = 260.0
+offset_right = 43.5
+offset_bottom = 348.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "this is a label"
-label_settings = SubResource("LabelSettings_qcv7r")
-horizontal_alignment = 1
-vertical_alignment = 1
+text = "???"
+label_settings = SubResource("LabelSettings_lkpjo")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1454091220]
+libraries/ = SubResource("AnimationLibrary_q6dpp")
+
+[node name="Animation" type="Sprite2D" parent="." unique_id=787190442]
+visible = false
+position = Vector2(960, 540)
+scale = Vector2(6, 6)
+texture = ExtResource("1_modre")
 
 [connection signal="pressed" from="Return Button" to="." method="_on_return_button_pressed"]

@@ -4,15 +4,25 @@ extends Control
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	$Sprite2D.visible = true
-	$Label.visible = false
+	$Animation.visible = true
 	$"Return Button".visible = false
+	$"Roll Result".visible = false
+	$Label.visible = false
 	animation_player.play("temp")
 	await $AnimationPlayer.animation_finished
 	$Label.text = Global.roll_result
-	$Sprite2D.visible = false
+	if Global.roll_result == "Common":
+		$"Roll Result".texture = load("res://sprites/hellokitty_C.png")
+	elif Global.roll_result == "Rare":
+		$"Roll Result".texture = load("res://sprites/hellokitty_R.png")
+	elif Global.roll_result == "Epic":
+		$"Roll Result".texture = load("res://sprites/hellokitty_E.png")
+	elif Global.roll_result == "Legendary":
+		$"Roll Result".texture = load("res://sprites/hellokitty_L.png")
 	$Label.visible = true
 	$"Return Button".visible = true
+	$"Roll Result".visible = true
+	$Animation.visible = false
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:

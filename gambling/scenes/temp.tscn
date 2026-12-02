@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://lbq84jlqic5"]
+[gd_scene format=3 uid="uid://ce4rfl06jp0rt"]
 
-[ext_resource type="Script" uid="uid://ctt2otjnjg04r" path="res://scripts/rewards.gd" id="1_44cgt"]
+[ext_resource type="Script" uid="uid://ctt2otjnjg04r" path="res://scripts/rewards_C.gd" id="1_hj7jr"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ljkg4"]
 font_size = 64
@@ -12,7 +12,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_44cgt")
+script = ExtResource("1_hj7jr")
 
 [node name="Return Button" type="Button" parent="." unique_id=103362821]
 layout_mode = 0
