@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://qnadvxog2xl4"]
+
+[ext_resource type="Texture2D" uid="uid://ci50obegifv83" path="res://sprites/mystery bag.png" id="1_grljc"]
+
+[sub_resource type="Animation" id="Animation_e8g73"]
+resource_name = "mystery bag open"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_lg3fp"]
+_data = {
+&"mystery bag open": SubResource("Animation_e8g73")
+}
+
+[node name="mystery bag" type="Node2D" unique_id=204215724]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1212114532]
+texture = ExtResource("1_grljc")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=47565124]
+libraries/ = SubResource("AnimationLibrary_lg3fp")
