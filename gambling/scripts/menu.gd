@@ -9,7 +9,7 @@ func _process(_delta: float) -> void:
 	pass
 
 func _on_roll_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://scenes/rolling_screen.tscn")
+	get_tree().change_scene_to_file("res://scenes/rolling.tscn")
 
 func _on_quit_button_pressed() -> void:
 	get_tree().quit()

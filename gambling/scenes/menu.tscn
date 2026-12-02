@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://crlv6ykp6qxur"]
 
-[ext_resource type="Script" uid="uid://ir3s5qnivspn" path="res://scenes/scripts/menu.gd" id="1_lti8b"]
+[ext_resource type="Script" uid="uid://ir3s5qnivspn" path="res://scripts/menu.gd" id="1_lti8b"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_vsb4k"]
 font_size = 96
@@ -9,7 +9,7 @@ outline_color = Color(0, 0, 0, 1)
 shadow_size = 5
 shadow_color = Color(0, 0, 0, 1)
 
-[node name="Menu" type="Control" unique_id=692421673]
+[node name="Menu Screen" type="Control" unique_id=692421673]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -51,7 +51,7 @@ grow_vertical = 2
 scale = Vector2(2, 2)
 text = "Roll"
 
-[node name="Rewards" type="Button" parent="." unique_id=2146305106]
+[node name="Rewards Button" type="Button" parent="." unique_id=2146305106]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -82,5 +82,5 @@ scale = Vector2(2, 2)
 text = "Quit"
 
 [connection signal="pressed" from="Roll Button" to="." method="_on_roll_button_pressed"]
-[connection signal="pressed" from="Rewards" to="." method="_on_rewards_pressed"]
+[connection signal="pressed" from="Rewards Button" to="." method="_on_rewards_pressed"]
 [connection signal="pressed" from="Quit Button" to="." method="_on_quit_button_pressed"]
