@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://crjv5cy2gbwf"]
 
 [ext_resource type="Texture2D" uid="uid://dyepb3xqa7ib3" path="res://sprites/hellokitty_L.png" id="1_cew64"]
+[ext_resource type="Script" uid="uid://buq0crsjnbmxd" path="res://scripts/rewards_L.gd" id="1_ltrsg"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ljkg4"]
 font_size = 64
@@ -12,6 +13,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_ltrsg")
 
 [node name="Return Button" type="Button" parent="." unique_id=103362821]
 layout_mode = 0
@@ -52,3 +54,6 @@ text = "Legendary
 ???"
 label_settings = SubResource("LabelSettings_ljkg4")
 horizontal_alignment = 1
+
+[connection signal="pressed" from="Return Button" to="." method="_on_return_button_pressed"]
+[connection signal="pressed" from="Next Button" to="." method="_on_next_button_pressed"]
