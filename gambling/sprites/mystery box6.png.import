@@ -2,16 +2,36 @@
 
 importer="texture"
 type="CompressedTexture2D"
+<<<<<<< Updated upstream
 uid="uid://bhabmjm66tvvh"
 path="res://.godot/imported/mystery box6.png-be5228c1380945c92b00eceb1e384135.ctex"
+=======
+<<<<<<<< Updated upstream:gambling/sprites/mystery bag.png.import
+uid="uid://ci50obegifv83"
+path="res://.godot/imported/mystery bag.png-805c8d9f2e2caa74c9d7087a98c082fa.ctex"
+========
+uid="uid://kdpg01o5wgaa"
+path="res://.godot/imported/mystery box6.png-be5228c1380945c92b00eceb1e384135.ctex"
+>>>>>>>> Stashed changes:gambling/sprites/mystery box6.png.import
+>>>>>>> Stashed changes
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
+<<<<<<< Updated upstream
 source_file="res://sprites/mystery box6.png"
 dest_files=["res://.godot/imported/mystery box6.png-be5228c1380945c92b00eceb1e384135.ctex"]
+=======
+<<<<<<<< Updated upstream:gambling/sprites/mystery bag.png.import
+source_file="res://sprites/mystery bag.png"
+dest_files=["res://.godot/imported/mystery bag.png-805c8d9f2e2caa74c9d7087a98c082fa.ctex"]
+========
+source_file="res://sprites/mystery box6.png"
+dest_files=["res://.godot/imported/mystery box6.png-be5228c1380945c92b00eceb1e384135.ctex"]
+>>>>>>>> Stashed changes:gambling/sprites/mystery box6.png.import
+>>>>>>> Stashed changes
 
 [params]
 

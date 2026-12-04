@@ -2,7 +2,11 @@
 
 importer="texture"
 type="CompressedTexture2D"
+<<<<<<< Updated upstream
 uid="uid://bjfo1ivkthgr8"
+=======
+uid="uid://l7ov12o8p2tb"
+>>>>>>> Stashed changes
 path="res://.godot/imported/mystery box7.png-d38b97336d7ca259a1164423353c6391.ctex"
 metadata={
 "vram_texture": false
