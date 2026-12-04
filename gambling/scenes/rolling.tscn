@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://s8mhursi6ii4"]
 
-[ext_resource type="Script" uid="uid://tahy3meoolsi" path="res://scripts/rolling_screen.gd" id="1_1pvw5"]
+[ext_resource type="Script" uid="uid://tahy3meoolsi" path="res://scripts/rolling.gd" id="1_1pvw5"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_kfxhd"]
 font_size = 96

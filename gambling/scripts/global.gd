@@ -9,3 +9,11 @@ var roll_results = {
 }
 
 var roll_result : String = ""
+
+var roll_count : int = 1
+
+var last_rolls: Array = []
+
+var wfj_res : bool = false
+
+var wfj_rew : bool = false
