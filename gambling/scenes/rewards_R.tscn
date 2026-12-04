@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://5a7a8fmgqnlg"]
 
 [ext_resource type="Script" uid="uid://c4nbc0d0jj0wl" path="res://scripts/rewards_R.gd" id="1_m1dvj"]
-[ext_resource type="Texture2D" uid="uid://dql2nwgnl4ny1" path="res://sprites/hellokitty_R.png" id="2_pv53x"]
+[ext_resource type="Texture2D" uid="uid://dql2nwgnl4ny1" path="res://sprites/characters/hellokitty_R.png" id="2_pv53x"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ljkg4"]
 font_size = 64

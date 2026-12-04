@@ -7,7 +7,7 @@ func _ready() -> void:
 	if Global.roll_results["Mythical"] < 1:
 		$HellokittyM.modulate = Color.BLACK
 	else:
-		$HellokittyM.texture = load("res://sprites/18.png")
+		$HellokittyM.texture = load("res://sprites/animations/18.png")
 		$Label.text = "Mythical
 		x %d" % Global.roll_results["Mythical"]
 	

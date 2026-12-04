@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://crjv5cy2gbwf"]
 
-[ext_resource type="Texture2D" uid="uid://dyepb3xqa7ib3" path="res://sprites/hellokitty_L.png" id="1_cew64"]
+[ext_resource type="Texture2D" uid="uid://dyepb3xqa7ib3" path="res://sprites/characters/hellokitty_L.png" id="1_cew64"]
 [ext_resource type="Script" uid="uid://buq0crsjnbmxd" path="res://scripts/rewards_L.gd" id="1_ltrsg"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ljkg4"]

@@ -7,11 +7,11 @@ var playing_animation : bool = false
 var wfj_c : bool = false
 
 var rarity_textures = { # Preloads textures for the sprites to use to display the results of your rolling.
-	"Common": preload("res://sprites/hellokitty_C.png"),
-	"Rare": preload("res://sprites/hellokitty_R.png"),
-	"Epic": preload("res://sprites/hellokitty_E.png"),
-	"Legendary": preload("res://sprites/hellokitty_L.png"),
-	"Mythical": preload("res://sprites/18.png")
+	"Common": preload("res://sprites/characters/hellokitty_C.png"),
+	"Rare": preload("res://sprites/characters/hellokitty_R.png"),
+	"Epic": preload("res://sprites/characters/hellokitty_E.png"),
+	"Legendary": preload("res://sprites/characters/hellokitty_L.png"),
+	"Mythical": preload("res://sprites/animations/18.png")
 }
 
 func _ready() -> void: #Determines if you did a 1 or 10 roll then plays an animation.
