@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://s8mhursi6ii4"]
 
-[ext_resource type="Script" uid="uid://tahy3meoolsi" path="res://scripts/rolling.gd" id="1_1pvw5"]
+[ext_resource type="Script" uid="uid://tahy3meoolsi" path="res://scripts/ui/rolling.gd" id="1_1pvw5"]
+[ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_q5oct"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_kfxhd"]
 font_size = 96
@@ -17,6 +18,10 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_1pvw5")
+
+[node name="Shop Front" type="Sprite2D" parent="." unique_id=1332608681]
+position = Vector2(960, 540)
+texture = ExtResource("2_q5oct")
 
 [node name="One Roll Button" type="Button" parent="." unique_id=209204842]
 layout_mode = 1
@@ -70,7 +75,7 @@ offset_right = 456.0
 offset_bottom = -325.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "GAMBLING GALORE"
+text = "The Goody Goods"
 label_settings = SubResource("LabelSettings_kfxhd")
 horizontal_alignment = 1
 vertical_alignment = 1

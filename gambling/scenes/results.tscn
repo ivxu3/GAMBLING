@@ -1,50 +1,51 @@
 [gd_scene format=3 uid="uid://bxwutiblgpqqn"]
 
-[ext_resource type="Texture2D" uid="uid://ddl6ktsdvbl6n" path="res://sprites/animations/temp1.png" id="1_modre"]
-[ext_resource type="Script" uid="uid://rkoyv84ugdnl" path="res://scripts/results.gd" id="1_qcv7r"]
-[ext_resource type="Texture2D" uid="uid://cxtwmejr3b8gu" path="res://sprites/animations/temp0.png" id="2_qcv7r"]
-[ext_resource type="Texture2D" uid="uid://co04qrwpdtj0d" path="res://sprites/animations/temp2.png" id="3_lkpjo"]
-[ext_resource type="Texture2D" uid="uid://djbf2p6nm21wn" path="res://sprites/animations/temp3.png" id="4_fiyj5"]
-[ext_resource type="Texture2D" uid="uid://xlkn5hmi0j13" path="res://sprites/animations/temp4.png" id="5_xbu6e"]
-[ext_resource type="Texture2D" uid="uid://d2vptipqpnkob" path="res://sprites/animations/temp5.png" id="6_yew12"]
-[ext_resource type="Texture2D" uid="uid://cf337embpf6k7" path="res://sprites/animations/temp6.png" id="7_j1hy4"]
-[ext_resource type="Texture2D" uid="uid://c6uxf3x61qoht" path="res://sprites/animations/temp7.png" id="8_2frqc"]
-[ext_resource type="Texture2D" uid="uid://omm76pjt82l2" path="res://sprites/animations/temp8.png" id="9_qcjf8"]
-[ext_resource type="Texture2D" uid="uid://duig28y5ad0dg" path="res://sprites/animations/temp9.png" id="10_pqdl4"]
-[ext_resource type="Texture2D" uid="uid://b8og7h8chl3ni" path="res://sprites/animations/temp10.png" id="11_8ysa7"]
-[ext_resource type="Texture2D" uid="uid://bn8w7kyvotfn0" path="res://sprites/animations/temp11.png" id="12_2lch0"]
-[ext_resource type="Texture2D" uid="uid://b3vi85hf8ij64" path="res://sprites/animations/temp12.png" id="13_tgjtb"]
-[ext_resource type="Texture2D" uid="uid://dmew07c0cl4us" path="res://sprites/animations/temp13.png" id="14_amnoy"]
-[ext_resource type="Texture2D" uid="uid://dvwlapv71jwms" path="res://sprites/animations/temp14.png" id="15_3ixtd"]
-[ext_resource type="Texture2D" uid="uid://du6iv5mlikhwj" path="res://sprites/animations/temp15.png" id="16_76f22"]
-[ext_resource type="Texture2D" uid="uid://vgp4oku0474l" path="res://sprites/animations/temp16.png" id="17_urbhj"]
-[ext_resource type="Texture2D" uid="uid://bmwy4mtjhruob" path="res://sprites/animations/temp17.png" id="18_gofl4"]
-[ext_resource type="Texture2D" uid="uid://tyntlh7neyol" path="res://sprites/animations/temp18.png" id="19_scv4v"]
-[ext_resource type="Texture2D" uid="uid://bybgc8v1xtlao" path="res://sprites/animations/temp19.png" id="20_nuanw"]
-[ext_resource type="Texture2D" uid="uid://bclscgcrc07hd" path="res://sprites/animations/temp20.png" id="21_0qsfx"]
-[ext_resource type="Texture2D" uid="uid://qsxe8eml66p" path="res://sprites/characters/hellokitty_C.png" id="23_lkpjo"]
-[ext_resource type="Texture2D" uid="uid://cdxga55astlge" path="res://sprites/animations/1.png" id="24_q6dpp"]
-[ext_resource type="Texture2D" uid="uid://cjs27itw0if7w" path="res://sprites/animations/2.png" id="25_ensrq"]
-[ext_resource type="Texture2D" uid="uid://dnswhy0so4li2" path="res://sprites/animations/3.png" id="26_53g8m"]
-[ext_resource type="Texture2D" uid="uid://cwxcbg43kmcbl" path="res://sprites/animations/4.png" id="27_uaypp"]
-[ext_resource type="Texture2D" uid="uid://chgnlped1dojs" path="res://sprites/animations/5.png" id="28_rwkyk"]
-[ext_resource type="Texture2D" uid="uid://jfu6qj0gwr0k" path="res://sprites/animations/6.png" id="29_j2n06"]
-[ext_resource type="Texture2D" uid="uid://cjw2tnymiadte" path="res://sprites/animations/7.png" id="30_bafrb"]
-[ext_resource type="Texture2D" uid="uid://bnkon4f7t6udc" path="res://sprites/animations/8.png" id="31_qgkm3"]
-[ext_resource type="Texture2D" uid="uid://cfqfi8gscliah" path="res://sprites/animations/9.png" id="32_xm6dt"]
-[ext_resource type="Texture2D" uid="uid://l03uvtc6j8em" path="res://sprites/animations/10.png" id="33_cxipa"]
-[ext_resource type="Texture2D" uid="uid://b6akaykq1dlh3" path="res://sprites/animations/11.png" id="34_72aa2"]
-[ext_resource type="Texture2D" uid="uid://cvsmghlh7tq3g" path="res://sprites/animations/12.png" id="35_ak226"]
-[ext_resource type="Texture2D" uid="uid://bilpbgk40enwk" path="res://sprites/animations/13.png" id="36_513o7"]
-[ext_resource type="Texture2D" uid="uid://d36pn4dog2k8q" path="res://sprites/animations/14.png" id="37_uuwk1"]
-[ext_resource type="Texture2D" uid="uid://b47whdbqedfnr" path="res://sprites/animations/15.png" id="38_w1ehk"]
-[ext_resource type="Texture2D" uid="uid://dfjst7rb2mknb" path="res://sprites/animations/16.png" id="39_kr1ja"]
-[ext_resource type="Texture2D" uid="uid://bsq5u2alwgpjb" path="res://sprites/animations/17.png" id="40_6itco"]
-[ext_resource type="Texture2D" uid="uid://c330nuf7ayt6p" path="res://sprites/animations/18.png" id="41_wpw0h"]
-[ext_resource type="Texture2D" uid="uid://dhudrratwvw5o" path="res://sprites/animations/19.png" id="42_oe2ba"]
-[ext_resource type="Texture2D" uid="uid://dd1he0740ha4l" path="res://sprites/animations/20.png" id="43_42dgw"]
-[ext_resource type="Texture2D" uid="uid://b0aismb5liy6x" path="res://sprites/animations/21.png" id="44_lf5ee"]
-[ext_resource type="AudioStream" uid="uid://duk0h0mpkoneg" path="res://audio/wfj.wav" id="45_ensrq"]
+[ext_resource type="Texture2D" uid="uid://ddl6ktsdvbl6n" path="res://sprites/animations/results/temp1.png" id="1_modre"]
+[ext_resource type="Script" uid="uid://rkoyv84ugdnl" path="res://scripts/ui/results.gd" id="1_qcv7r"]
+[ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_53g8m"]
+[ext_resource type="Texture2D" uid="uid://cxtwmejr3b8gu" path="res://sprites/animations/results/temp0.png" id="2_qcv7r"]
+[ext_resource type="Texture2D" uid="uid://co04qrwpdtj0d" path="res://sprites/animations/results/temp2.png" id="3_lkpjo"]
+[ext_resource type="Texture2D" uid="uid://qsxe8eml66p" path="res://sprites/characters/hellokitty/hellokitty_C.png" id="3_uaypp"]
+[ext_resource type="Texture2D" uid="uid://djbf2p6nm21wn" path="res://sprites/animations/results/temp3.png" id="4_fiyj5"]
+[ext_resource type="Script" uid="uid://da1j7t26v7xck" path="res://scripts/roll_result.gd" id="4_uaypp"]
+[ext_resource type="Texture2D" uid="uid://xlkn5hmi0j13" path="res://sprites/animations/results/temp4.png" id="5_xbu6e"]
+[ext_resource type="Texture2D" uid="uid://d2vptipqpnkob" path="res://sprites/animations/results/temp5.png" id="6_yew12"]
+[ext_resource type="Texture2D" uid="uid://cf337embpf6k7" path="res://sprites/animations/results/temp6.png" id="7_j1hy4"]
+[ext_resource type="Texture2D" uid="uid://c6uxf3x61qoht" path="res://sprites/animations/results/temp7.png" id="8_2frqc"]
+[ext_resource type="Texture2D" uid="uid://omm76pjt82l2" path="res://sprites/animations/results/temp8.png" id="9_qcjf8"]
+[ext_resource type="Texture2D" uid="uid://duig28y5ad0dg" path="res://sprites/animations/results/temp9.png" id="10_pqdl4"]
+[ext_resource type="Texture2D" uid="uid://b8og7h8chl3ni" path="res://sprites/animations/results/temp10.png" id="11_8ysa7"]
+[ext_resource type="Texture2D" uid="uid://bn8w7kyvotfn0" path="res://sprites/animations/results/temp11.png" id="12_2lch0"]
+[ext_resource type="Texture2D" uid="uid://b3vi85hf8ij64" path="res://sprites/animations/results/temp12.png" id="13_tgjtb"]
+[ext_resource type="Texture2D" uid="uid://dmew07c0cl4us" path="res://sprites/animations/results/temp13.png" id="14_amnoy"]
+[ext_resource type="Texture2D" uid="uid://dvwlapv71jwms" path="res://sprites/animations/results/temp14.png" id="15_3ixtd"]
+[ext_resource type="Texture2D" uid="uid://du6iv5mlikhwj" path="res://sprites/animations/results/temp15.png" id="16_76f22"]
+[ext_resource type="Texture2D" uid="uid://vgp4oku0474l" path="res://sprites/animations/results/temp16.png" id="17_urbhj"]
+[ext_resource type="Texture2D" uid="uid://bmwy4mtjhruob" path="res://sprites/animations/results/temp17.png" id="18_gofl4"]
+[ext_resource type="Texture2D" uid="uid://tyntlh7neyol" path="res://sprites/animations/results/temp18.png" id="19_scv4v"]
+[ext_resource type="Texture2D" uid="uid://bybgc8v1xtlao" path="res://sprites/animations/results/temp19.png" id="20_nuanw"]
+[ext_resource type="Texture2D" uid="uid://bclscgcrc07hd" path="res://sprites/animations/results/temp20.png" id="21_0qsfx"]
+[ext_resource type="Texture2D" uid="uid://cdxga55astlge" path="res://sprites/animations/wfj/1.png" id="24_q6dpp"]
+[ext_resource type="Texture2D" uid="uid://cjs27itw0if7w" path="res://sprites/animations/wfj/2.png" id="25_ensrq"]
+[ext_resource type="Texture2D" uid="uid://dnswhy0so4li2" path="res://sprites/animations/wfj/3.png" id="26_53g8m"]
+[ext_resource type="Texture2D" uid="uid://cwxcbg43kmcbl" path="res://sprites/animations/wfj/4.png" id="27_uaypp"]
+[ext_resource type="Texture2D" uid="uid://chgnlped1dojs" path="res://sprites/animations/wfj/5.png" id="28_rwkyk"]
+[ext_resource type="Texture2D" uid="uid://jfu6qj0gwr0k" path="res://sprites/animations/wfj/6.png" id="29_j2n06"]
+[ext_resource type="Texture2D" uid="uid://cjw2tnymiadte" path="res://sprites/animations/wfj/7.png" id="30_bafrb"]
+[ext_resource type="Texture2D" uid="uid://bnkon4f7t6udc" path="res://sprites/animations/wfj/8.png" id="31_qgkm3"]
+[ext_resource type="Texture2D" uid="uid://cfqfi8gscliah" path="res://sprites/animations/wfj/9.png" id="32_xm6dt"]
+[ext_resource type="Texture2D" uid="uid://l03uvtc6j8em" path="res://sprites/animations/wfj/10.png" id="33_cxipa"]
+[ext_resource type="Texture2D" uid="uid://b6akaykq1dlh3" path="res://sprites/animations/wfj/11.png" id="34_72aa2"]
+[ext_resource type="Texture2D" uid="uid://cvsmghlh7tq3g" path="res://sprites/animations/wfj/12.png" id="35_ak226"]
+[ext_resource type="Texture2D" uid="uid://bilpbgk40enwk" path="res://sprites/animations/wfj/13.png" id="36_513o7"]
+[ext_resource type="Texture2D" uid="uid://d36pn4dog2k8q" path="res://sprites/animations/wfj/14.png" id="37_uuwk1"]
+[ext_resource type="Texture2D" uid="uid://b47whdbqedfnr" path="res://sprites/animations/wfj/15.png" id="38_w1ehk"]
+[ext_resource type="Texture2D" uid="uid://dfjst7rb2mknb" path="res://sprites/animations/wfj/16.png" id="39_kr1ja"]
+[ext_resource type="Texture2D" uid="uid://bsq5u2alwgpjb" path="res://sprites/animations/wfj/17.png" id="40_6itco"]
+[ext_resource type="Texture2D" uid="uid://c330nuf7ayt6p" path="res://sprites/animations/wfj/18.png" id="41_wpw0h"]
+[ext_resource type="Texture2D" uid="uid://dhudrratwvw5o" path="res://sprites/animations/wfj/19.png" id="42_oe2ba"]
+[ext_resource type="Texture2D" uid="uid://dd1he0740ha4l" path="res://sprites/animations/wfj/20.png" id="43_42dgw"]
+[ext_resource type="Texture2D" uid="uid://b0aismb5liy6x" path="res://sprites/animations/wfj/21.png" id="44_lf5ee"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_lkpjo"]
 font_size = 64
@@ -111,6 +112,10 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_qcv7r")
 
+[node name="Shop Front" type="Sprite2D" parent="." unique_id=1106146035]
+position = Vector2(960, 540)
+texture = ExtResource("2_53g8m")
+
 [node name="Return Button" type="Button" parent="." unique_id=1940010541]
 layout_mode = 0
 offset_left = 32.0
@@ -120,55 +125,65 @@ offset_bottom = 75.0
 scale = Vector2(2, 2)
 text = "Return"
 
-[node name="Roll Result 2" type="Sprite2D" parent="." unique_id=1849988697]
-position = Vector2(960, 367)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("23_lkpjo")
+[node name="1" type="Sprite2D" parent="." unique_id=1849988697]
+position = Vector2(578, 381)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_uaypp")
+script = ExtResource("4_uaypp")
 
-[node name="Roll Result 3" type="Sprite2D" parent="." unique_id=1032185044]
-position = Vector2(1200, 713)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("23_lkpjo")
+[node name="2" type="Sprite2D" parent="." unique_id=1032185044]
+position = Vector2(1342, 779)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_uaypp")
+script = ExtResource("4_uaypp")
 
-[node name="Roll Result 4" type="Sprite2D" parent="." unique_id=118216269]
-position = Vector2(1440, 713)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("23_lkpjo")
+[node name="3" type="Sprite2D" parent="." unique_id=118216269]
+position = Vector2(1724, 779)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_uaypp")
+script = ExtResource("4_uaypp")
 
-[node name="Roll Result 5" type="Sprite2D" parent="." unique_id=3992241]
-position = Vector2(720, 713)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("23_lkpjo")
+[node name="4" type="Sprite2D" parent="." unique_id=3992241]
+position = Vector2(578, 779)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_uaypp")
+script = ExtResource("4_uaypp")
 
-[node name="Roll Result 6" type="Sprite2D" parent="." unique_id=1624942194]
-position = Vector2(480, 713)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("23_lkpjo")
+[node name="5" type="Sprite2D" parent="." unique_id=1624942194]
+position = Vector2(196, 779)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_uaypp")
+script = ExtResource("4_uaypp")
 
-[node name="Roll Result 7" type="Sprite2D" parent="." unique_id=633439829]
-position = Vector2(480, 367)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("23_lkpjo")
+[node name="6" type="Sprite2D" parent="." unique_id=633439829]
+position = Vector2(196.00002, 381)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_uaypp")
+script = ExtResource("4_uaypp")
 
-[node name="Roll Result 8" type="Sprite2D" parent="." unique_id=478970818]
-position = Vector2(720, 367)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("23_lkpjo")
+[node name="7" type="Sprite2D" parent="." unique_id=478970818]
+position = Vector2(960, 381)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_uaypp")
+script = ExtResource("4_uaypp")
 
-[node name="Roll Result 9" type="Sprite2D" parent="." unique_id=708954900]
-position = Vector2(1200, 367)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("23_lkpjo")
+[node name="8" type="Sprite2D" parent="." unique_id=708954900]
+position = Vector2(1342, 381)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_uaypp")
+script = ExtResource("4_uaypp")
 
-[node name="Roll Result 10" type="Sprite2D" parent="." unique_id=549479033]
-position = Vector2(1440, 367)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("23_lkpjo")
+[node name="9" type="Sprite2D" parent="." unique_id=549479033]
+position = Vector2(1724.0001, 381)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_uaypp")
+script = ExtResource("4_uaypp")
 
-[node name="Roll Result 1" type="Sprite2D" parent="." unique_id=466158274]
-position = Vector2(960, 713)
-scale = Vector2(0.75, 0.75)
-texture = ExtResource("23_lkpjo")
+[node name="0" type="Sprite2D" parent="." unique_id=466158274]
+position = Vector2(960, 779)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_uaypp")
+script = ExtResource("4_uaypp")
 
 [node name="Label" type="Label" parent="." unique_id=1642728360]
 visible = false
@@ -190,13 +205,8 @@ label_settings = SubResource("LabelSettings_lkpjo")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1454091220]
 libraries/ = SubResource("AnimationLibrary_q6dpp")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=350989139]
-stream = ExtResource("45_ensrq")
-
 [node name="Animation" type="Sprite2D" parent="." unique_id=787190442]
 visible = false
 position = Vector2(960, 540)
 scale = Vector2(6, 6)
 texture = ExtResource("2_qcv7r")
-
-[connection signal="pressed" from="Return Button" to="." method="_on_return_button_pressed"]
