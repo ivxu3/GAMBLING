@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://crlv6ykp6qxur"]
 
-[ext_resource type="Script" uid="uid://ir3s5qnivspn" path="res://scripts/menu.gd" id="1_lti8b"]
+[ext_resource type="Script" uid="uid://ir3s5qnivspn" path="res://scripts/ui/menu.gd" id="1_lti8b"]
+[ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_vjb58"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_vsb4k"]
 font_size = 96
@@ -18,6 +19,10 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_lti8b")
 
+[node name="Shop Front" type="Sprite2D" parent="." unique_id=1380047435]
+position = Vector2(960, 540)
+texture = ExtResource("2_vjb58")
+
 [node name="Title" type="Label" parent="." unique_id=2023817647]
 layout_mode = 1
 anchors_preset = 8
@@ -31,7 +36,7 @@ offset_right = 456.0
 offset_bottom = -325.0
 grow_horizontal = 2
 grow_vertical = 2
-text = "GAMBLING GALORE"
+text = "The Goody Goods"
 label_settings = SubResource("LabelSettings_vsb4k")
 horizontal_alignment = 1
 vertical_alignment = 1
