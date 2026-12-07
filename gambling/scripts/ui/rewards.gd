@@ -1,7 +1,7 @@
 extends Control
 
 func _ready() -> void:
-	if check(Global.hellokitty) == true:
+	if check(Global.rarities) == true:
 		$"Hello Kitty".text = "Hello Kitty"
 	else:
 		$"Hello Kitty".text = "???"

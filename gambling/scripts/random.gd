@@ -8,7 +8,7 @@ var rarities : Dictionary = { # Assigns a rarity tier a number. A higher number 
 	"M": 6
 }
 var rng := RandomNumberGenerator.new() # Initializes RNG instance
-var prefix := ""
+var prefix := "" # Have these variables store two results from the RNG and somehow use them to display the result dynamically
 var suffix := ""
 
 func _ready() -> void:
@@ -38,3 +38,6 @@ func get_rarity():
 		roll -= rarities[n]
 
 	return "C" # Fallback if get_rarity() for some reason fails.
+
+func get_character():
+	pass

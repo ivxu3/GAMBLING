@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://co04qrwpdtj0d" path="res://sprites/animations/results/temp2.png" id="3_lkpjo"]
 [ext_resource type="Texture2D" uid="uid://qsxe8eml66p" path="res://sprites/characters/hellokitty/hellokitty_C.png" id="3_uaypp"]
 [ext_resource type="Texture2D" uid="uid://djbf2p6nm21wn" path="res://sprites/animations/results/temp3.png" id="4_fiyj5"]
-[ext_resource type="Script" uid="uid://da1j7t26v7xck" path="res://roll_result.gd" id="4_uaypp"]
+[ext_resource type="Script" uid="uid://da1j7t26v7xck" path="res://scripts/universal/roll_result.gd" id="4_uaypp"]
 [ext_resource type="Texture2D" uid="uid://xlkn5hmi0j13" path="res://sprites/animations/results/temp4.png" id="5_xbu6e"]
 [ext_resource type="Texture2D" uid="uid://d2vptipqpnkob" path="res://sprites/animations/results/temp5.png" id="6_yew12"]
 [ext_resource type="Texture2D" uid="uid://cf337embpf6k7" path="res://sprites/animations/results/temp6.png" id="7_j1hy4"]
@@ -210,3 +210,13 @@ visible = false
 position = Vector2(960, 540)
 scale = Vector2(6, 6)
 texture = ExtResource("2_qcv7r")
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=929682240]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ItemList" type="ItemList" parent="." unique_id=1797013664]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0

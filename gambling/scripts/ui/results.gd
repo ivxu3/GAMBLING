@@ -10,8 +10,8 @@ var rarity_textures = { # Preloads textures for the sprites to use to display th
 	"E": preload("res://sprites/characters/hellokitty/hellokitty_E.png"),
 	"L": preload("res://sprites/characters/hellokitty/hellokitty_L.png"),
 	"M": preload("res://sprites/characters/hellokitty/hellokitty_M.png")
-}
-
+} # This needs a MASSIVE rework to support Cinnamoroll and future characters
+# perhaps get variables from random.gd results and somehow use them to load whatever png it needs to load
 func _ready() -> void: #Determines if you did 1 or 10 rolls then plays an animation.
 	playing_animation = true
 	if Global.last_rolls.size() <= 1:
