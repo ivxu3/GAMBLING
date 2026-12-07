@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://keei0feddl72"]
+
+[ext_resource type="Texture2D" uid="uid://b5a3ngwy6l877" path="res://sprites/animations/results/mystery bag1.png" id="1_7vac0"]
+[ext_resource type="Texture2D" uid="uid://dir5e8ge4h8j6" path="res://sprites/animations/results/mystery bag2.png" id="2_0b5sb"]
+[ext_resource type="Texture2D" uid="uid://dk2natxmggk56" path="res://sprites/animations/results/mystery bag3.png" id="3_vkm47"]
+[ext_resource type="Texture2D" uid="uid://dqhnietp8v2v6" path="res://sprites/animations/results/mystery bag4.png" id="4_kwvun"]
+[ext_resource type="Texture2D" uid="uid://c2q3g8hneqg1h" path="res://sprites/animations/results/mystery bag5.png" id="5_7xx5h"]
+[ext_resource type="Texture2D" uid="uid://bhl688wt8movs" path="res://sprites/animations/results/mystery bag6.png" id="6_643r0"]
+[ext_resource type="Texture2D" uid="uid://bxjdij0rjd1t2" path="res://sprites/animations/results/mystery bag7.png" id="7_8mtnq"]
+[ext_resource type="Texture2D" uid="uid://p2j52ptynutf" path="res://sprites/animations/results/mystery bag8.png" id="8_84qfr"]
+
+[sub_resource type="Animation" id="Animation_er8d2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_7vac0")]
+}
+
+[sub_resource type="Animation" id="Animation_a04tl"]
+resource_name = "open"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_7vac0"), ExtResource("2_0b5sb"), ExtResource("3_vkm47"), ExtResource("4_kwvun"), ExtResource("5_7xx5h"), ExtResource("6_643r0"), ExtResource("7_8mtnq"), ExtResource("8_84qfr")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_i8wky"]
+_data = {
+&"RESET": SubResource("Animation_er8d2"),
+&"open": SubResource("Animation_a04tl")
+}
+
+[node name="Node2D" type="Node2D" unique_id=895330818]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=710254263]
+texture = ExtResource("1_7vac0")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=882620298]
+libraries/ = SubResource("AnimationLibrary_i8wky")
