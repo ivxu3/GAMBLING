@@ -2,7 +2,8 @@ extends Node
 
 const CHARACTERS = { # Add more characters here
 	"hellokitty": "Hello Kitty",
-	"cinnamoroll": "Cinnamoroll"
+	"cinnamoroll": "Cinnamoroll",
+	"keroppi": "Keroppi"
 }
 
 var collection : Dictionary = {}
