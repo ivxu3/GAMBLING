@@ -1,6 +1,11 @@
 [gd_scene format=3 uid="uid://bmiraxu4od57d"]
 
 [ext_resource type="Script" uid="uid://ekex3d6cqh3x" path="res://scripts/random.gd" id="1_2e35y"]
+[ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_jcyd2"]
 
 [node name="random" type="Node2D" unique_id=345428386]
 script = ExtResource("1_2e35y")
+
+[node name="Shop Front" type="Sprite2D" parent="." unique_id=1757864225]
+position = Vector2(960, 540)
+texture = ExtResource("2_jcyd2")

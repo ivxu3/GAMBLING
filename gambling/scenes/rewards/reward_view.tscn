@@ -1,8 +1,8 @@
-[gd_scene format=3 uid="uid://5ohfd171ss8"]
+[gd_scene format=3 uid="uid://dcm485lp83dd6"]
 
-[ext_resource type="Script" uid="uid://b5nhvwtxxkl8b" path="res://scripts/cinnamoroll_C.gd" id="1_sg15t"]
-[ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_mohif"]
-[ext_resource type="Texture2D" uid="uid://do3j5y64nivhg" path="res://sprites/characters/cinnamoroll/cinnamoroll_C.png" id="2_p4dsu"]
+[ext_resource type="Script" uid="uid://dghfkqjkkvisb" path="res://scripts/ui/reward_view.gd" id="1_5xwai"]
+[ext_resource type="Texture2D" uid="uid://qsxe8eml66p" path="res://sprites/characters/hellokitty/hellokitty_C.png" id="2_8ywco"]
+[ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_f4flb"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ljkg4"]
 font_size = 64
@@ -14,33 +14,33 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_sg15t")
+script = ExtResource("1_5xwai")
 
-[node name="Shop Front" type="Sprite2D" parent="." unique_id=358883202]
+[node name="Shop Front" type="Sprite2D" parent="." unique_id=855022507]
 position = Vector2(960, 540)
-texture = ExtResource("2_mohif")
+texture = ExtResource("2_f4flb")
 
 [node name="Return Button" type="Button" parent="." unique_id=103362821]
 layout_mode = 0
 offset_left = 32.0
 offset_top = 32.0
-offset_right = 148.0
-offset_bottom = 75.0
-scale = Vector2(2, 2)
+offset_right = 264.0
+offset_bottom = 118.0
+theme_override_font_sizes/font_size = 32
 text = "Return"
 
 [node name="Next Button" type="Button" parent="." unique_id=1957216248]
 layout_mode = 0
 offset_left = 1656.0
 offset_top = 32.0
-offset_right = 1772.0
-offset_bottom = 75.0
-scale = Vector2(2, 2)
+offset_right = 1888.0
+offset_bottom = 118.0
+theme_override_font_sizes/font_size = 32
 text = "Next"
 
-[node name="CinnamorollC" type="Sprite2D" parent="." unique_id=874518129]
+[node name="Character" type="Sprite2D" parent="." unique_id=874518129]
 position = Vector2(960, 540)
-texture = ExtResource("2_p4dsu")
+texture = ExtResource("2_8ywco")
 
 [node name="Label" type="Label" parent="." unique_id=330598957]
 layout_mode = 1
