@@ -10,7 +10,8 @@ config_version=5
 
 [application]
 
-config/name="Goody Goods"
+config/name="The Goody Goods"
+config/description="the best gambling game of all time"
 run/main_scene="res://scenes/menu.tscn"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="uid://c4jme3t75xqm2"

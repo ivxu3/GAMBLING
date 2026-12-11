@@ -1,9 +1,9 @@
-[gd_scene format=3 uid="uid://cnqifpann4oac"]
+[gd_scene format=3 uid="uid://dcm485lp83dd6"]
 
-[ext_resource type="Script" path="res://scripts/ui/reward_view.gd" id="1_5xwai"]
+[ext_resource type="Script" uid="uid://dghfkqjkkvisb" path="res://scripts/ui/reward_view.gd" id="1_5xwai"]
 [ext_resource type="Texture2D" uid="uid://qsxe8eml66p" path="res://sprites/characters/hellokitty/hellokitty_C.png" id="2_8ywco"]
 [ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_f4flb"]
-[ext_resource type="FontFile" path="res://text/Vanilla Caramel.otf" id="3_vyvhf"]
+[ext_resource type="FontFile" uid="uid://b55yw04joeqwn" path="res://text/Vanilla Caramel.otf" id="3_vyvhf"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ljkg4"]
 font_size = 64
