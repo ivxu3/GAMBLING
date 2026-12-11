@@ -5,7 +5,6 @@
 [ext_resource type="FontFile" uid="uid://b55yw04joeqwn" path="res://text/Vanilla Caramel.otf" id="3_5vb3i"]
 
 [sub_resource type="Theme" id="Theme_5vb3i"]
-default_font = ExtResource("3_5vb3i")
 
 [sub_resource type="LabelSettings" id="LabelSettings_pstus"]
 font_size = 96
