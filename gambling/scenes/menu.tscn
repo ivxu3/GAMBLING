@@ -30,10 +30,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -451.0
-offset_top = -476.0
-offset_right = 461.0
-offset_bottom = -344.0
+offset_left = -456.0
+offset_top = -465.0
+offset_right = 456.0
+offset_bottom = -333.0
 grow_horizontal = 2
 grow_vertical = 2
 text = "The Goody Goods"
@@ -70,7 +70,7 @@ offset_right = -421.0
 offset_bottom = 292.0
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 32
 text = "Rewards"
 
 [node name="Quit Button" type="Button" parent="." unique_id=1448859865]
@@ -86,7 +86,7 @@ offset_right = -27.0
 offset_bottom = 291.0
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 32
 text = "Quit"
 
 [connection signal="pressed" from="Roll Button" to="." method="_on_roll_button_pressed"]

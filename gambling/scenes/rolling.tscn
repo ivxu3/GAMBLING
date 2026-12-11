@@ -32,10 +32,11 @@ anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -420.0
 offset_top = -43.0
-offset_right = -304.0
+offset_right = -188.0
+offset_bottom = 43.0
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 32
 text = "One Roll"
 
 [node name="Ten Rolls Button" type="Button" parent="." unique_id=1529248724]
@@ -47,19 +48,20 @@ anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = 188.0
 offset_top = -43.0
-offset_right = 304.0
+offset_right = 420.0
+offset_bottom = 43.0
 grow_horizontal = 2
 grow_vertical = 2
-scale = Vector2(2, 2)
+theme_override_font_sizes/font_size = 32
 text = "Ten Rolls"
 
 [node name="Return Button" type="Button" parent="." unique_id=1410650397]
 layout_mode = 1
 offset_left = 32.0
 offset_top = 32.0
-offset_right = 148.0
-offset_bottom = 75.0
-scale = Vector2(2, 2)
+offset_right = 264.0
+offset_bottom = 118.0
+theme_override_font_sizes/font_size = 32
 text = "Return"
 
 [node name="Title" type="Label" parent="." unique_id=1139751924]
@@ -70,9 +72,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -456.0
-offset_top = -457.0
+offset_top = -465.0
 offset_right = 456.0
-offset_bottom = -325.0
+offset_bottom = -333.0
 grow_horizontal = 2
 grow_vertical = 2
 text = "The Goody Goods"
