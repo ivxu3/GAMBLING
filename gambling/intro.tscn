@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cnvjjixf3sv2t"]
+
+[ext_resource type="Script" uid="uid://cyrrbfax55hoo" path="res://scripts/intro.gd" id="1_s2ta7"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ayt76"]
+font_size = 96
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 5
+shadow_color = Color(0, 0, 0, 1)
+
+[node name="Intro" type="Node2D" unique_id=1632643222]
+script = ExtResource("1_s2ta7")
+
+[node name="Label" type="Label" parent="." unique_id=243306251]
+offset_left = 561.0
+offset_top = 443.0
+offset_right = 1497.0
+offset_bottom = 575.0
+text = "DISCLAIMER NOTICE"
+label_settings = SubResource("LabelSettings_ayt76")
+horizontal_alignment = 1
+vertical_alignment = 1
