@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ir3s5qnivspn" path="res://scripts/ui/menu.gd" id="1_lti8b"]
 [ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_vjb58"]
+[ext_resource type="FontFile" uid="uid://b55yw04joeqwn" path="res://text/Vanilla Caramel.otf" id="3_con2f"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_vsb4k"]
 font_size = 96
@@ -36,6 +37,7 @@ offset_right = 456.0
 offset_bottom = -333.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_con2f")
 text = "The Goody Goods"
 label_settings = SubResource("LabelSettings_vsb4k")
 horizontal_alignment = 1
@@ -54,6 +56,7 @@ offset_right = 744.0
 offset_bottom = 247.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_con2f")
 theme_override_font_sizes/font_size = 32
 text = "Enter Store"
 
@@ -70,8 +73,10 @@ offset_right = -317.5
 offset_bottom = 330.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_con2f")
 theme_override_font_sizes/font_size = 32
 text = "Rewards"
+icon_alignment = 1
 
 [node name="Quit Button" type="Button" parent="." unique_id=1448859865]
 layout_mode = 1
@@ -86,6 +91,7 @@ offset_right = 89.0
 offset_bottom = 329.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_con2f")
 theme_override_font_sizes/font_size = 32
 text = "Quit"
 

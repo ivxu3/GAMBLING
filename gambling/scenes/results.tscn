@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://rkoyv84ugdnl" path="res://scripts/ui/results.gd" id="1_qcv7r"]
 [ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_53g8m"]
+[ext_resource type="FontFile" uid="uid://b55yw04joeqwn" path="res://text/Vanilla Caramel.otf" id="3_lmve7"]
 [ext_resource type="Texture2D" uid="uid://qsxe8eml66p" path="res://sprites/characters/hellokitty/hellokitty_C.png" id="3_uaypp"]
 [ext_resource type="Script" uid="uid://da1j7t26v7xck" path="res://scripts/universal/roll_result.gd" id="4_uaypp"]
 [ext_resource type="Texture2D" uid="uid://b5a3ngwy6l877" path="res://sprites/animations/results/mystery bag1.png" id="6_72aa2"]
@@ -99,6 +100,7 @@ offset_left = 32.0
 offset_top = 32.0
 offset_right = 264.0
 offset_bottom = 118.0
+theme_override_fonts/font = ExtResource("3_lmve7")
 theme_override_font_sizes/font_size = 32
 text = "Return"
 

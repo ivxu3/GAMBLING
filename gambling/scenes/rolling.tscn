@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://tahy3meoolsi" path="res://scripts/ui/rolling.gd" id="1_1pvw5"]
 [ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_q5oct"]
+[ext_resource type="FontFile" uid="uid://b55yw04joeqwn" path="res://text/Vanilla Caramel.otf" id="3_u8aem"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_kfxhd"]
 font_size = 96
@@ -36,6 +37,7 @@ offset_right = -188.0
 offset_bottom = 43.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_u8aem")
 theme_override_font_sizes/font_size = 32
 text = "One Roll"
 
@@ -52,6 +54,7 @@ offset_right = 420.0
 offset_bottom = 43.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_u8aem")
 theme_override_font_sizes/font_size = 32
 text = "Ten Rolls"
 
@@ -61,6 +64,7 @@ offset_left = 32.0
 offset_top = 32.0
 offset_right = 264.0
 offset_bottom = 118.0
+theme_override_fonts/font = ExtResource("3_u8aem")
 theme_override_font_sizes/font_size = 32
 text = "Return"
 
@@ -77,6 +81,7 @@ offset_right = 456.0
 offset_bottom = -333.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_u8aem")
 text = "The Goody Goods"
 label_settings = SubResource("LabelSettings_kfxhd")
 horizontal_alignment = 1
