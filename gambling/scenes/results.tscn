@@ -5,14 +5,8 @@
 [ext_resource type="Texture2D" uid="uid://qsxe8eml66p" path="res://sprites/characters/hellokitty/hellokitty_C.png" id="3_uaypp"]
 [ext_resource type="Script" uid="uid://da1j7t26v7xck" path="res://scripts/universal/roll_result.gd" id="4_uaypp"]
 [ext_resource type="Texture2D" uid="uid://b5a3ngwy6l877" path="res://sprites/animations/results/mystery bag1.png" id="6_72aa2"]
+[ext_resource type="Animation" uid="uid://bd5c8m0bgqp6" path="res://animations/box unopening.res" id="7_2q2pa"]
 [ext_resource type="Texture2D" uid="uid://dir5e8ge4h8j6" path="res://sprites/animations/results/mystery bag2.png" id="7_ak226"]
-[ext_resource type="Texture2D" uid="uid://dk2natxmggk56" path="res://sprites/animations/results/mystery bag3.png" id="8_513o7"]
-[ext_resource type="Texture2D" uid="uid://dqhnietp8v2v6" path="res://sprites/animations/results/mystery bag4.png" id="9_uuwk1"]
-[ext_resource type="Texture2D" uid="uid://c2q3g8hneqg1h" path="res://sprites/animations/results/mystery bag5.png" id="10_w1ehk"]
-[ext_resource type="Texture2D" uid="uid://bhl688wt8movs" path="res://sprites/animations/results/mystery bag6.png" id="11_kr1ja"]
-[ext_resource type="Texture2D" uid="uid://bxjdij0rjd1t2" path="res://sprites/animations/results/mystery bag7.png" id="12_6itco"]
-[ext_resource type="Texture2D" uid="uid://p2j52ptynutf" path="res://sprites/animations/results/mystery bag8.png" id="13_wpw0h"]
-[ext_resource type="Texture2D" uid="uid://dotpbpoaru5xu" path="res://sprites/sanrio blindbox.png" id="34_amnoy"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_lkpjo"]
 font_size = 64
@@ -23,7 +17,7 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("Mystery Bag:texture")
+tracks/0/path = NodePath("Mystery Bag 0:texture")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -35,49 +29,116 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("Mystery Bag:scale")
+tracks/1/path = NodePath("Mystery Bag 1:texture")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
-"update": 0,
-"values": [Vector2(1, 1)]
-}
-
-[sub_resource type="Animation" id="Animation_oe2ba"]
-resource_name = "box unopening"
-length = 1.375
-step = 0.125
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("Mystery Bag:texture")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1, 1.125),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 1,
-"values": [ExtResource("6_72aa2"), ExtResource("6_72aa2"), ExtResource("7_ak226"), ExtResource("8_513o7"), ExtResource("9_uuwk1"), ExtResource("10_w1ehk"), ExtResource("11_kr1ja"), ExtResource("12_6itco"), ExtResource("13_wpw0h")]
+"values": [ExtResource("7_ak226")]
 }
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("Mystery Bag:scale")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(),
-"transitions": PackedFloat32Array(),
-"update": 0,
-"values": []
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Mystery Bag 9:texture")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("7_ak226")]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Mystery Bag 8:texture")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("7_ak226")]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Mystery Bag 7:texture")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("7_ak226")]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Mystery Bag 6:texture")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("7_ak226")]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Mystery Bag 5:texture")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("7_ak226")]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Mystery Bag 4:texture")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("7_ak226")]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("Mystery Bag 3:texture")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("7_ak226")]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("Mystery Bag 2:texture")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("7_ak226")]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_q6dpp"]
 _data = {
 &"RESET": SubResource("Animation_njjtt"),
-&"box unopening": SubResource("Animation_oe2ba")
+&"box unopening": ExtResource("7_2q2pa")
 }
 
 [node name="Results Screen" type="Control" unique_id=1735290892]
@@ -157,7 +218,6 @@ texture = ExtResource("3_uaypp")
 script = ExtResource("4_uaypp")
 
 [node name="0" type="Sprite2D" parent="." unique_id=466158274]
-visible = false
 position = Vector2(196, 381)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("3_uaypp")
@@ -183,14 +243,54 @@ label_settings = SubResource("LabelSettings_lkpjo")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1454091220]
 libraries/ = SubResource("AnimationLibrary_q6dpp")
 
-[node name="Blind Box" type="Sprite2D" parent="." unique_id=1738736936]
-visible = false
-position = Vector2(960, 650)
-texture = ExtResource("34_amnoy")
+[node name="Mystery Bag 9" type="Sprite2D" parent="." unique_id=1225148649]
+position = Vector2(1724, 779)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_ak226")
 
-[node name="Mystery Bag" type="Sprite2D" parent="." unique_id=787190442]
-visible = false
-position = Vector2(960, 650)
+[node name="Mystery Bag 8" type="Sprite2D" parent="." unique_id=1106320723]
+position = Vector2(1342, 779)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_ak226")
+
+[node name="Mystery Bag 7" type="Sprite2D" parent="." unique_id=2127852900]
+position = Vector2(960, 779)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_ak226")
+
+[node name="Mystery Bag 6" type="Sprite2D" parent="." unique_id=978978513]
+position = Vector2(578, 779)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_ak226")
+
+[node name="Mystery Bag 5" type="Sprite2D" parent="." unique_id=189873475]
+position = Vector2(196, 779)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_ak226")
+
+[node name="Mystery Bag 4" type="Sprite2D" parent="." unique_id=871273960]
+position = Vector2(1724, 381)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_ak226")
+
+[node name="Mystery Bag 3" type="Sprite2D" parent="." unique_id=1301154136]
+position = Vector2(1342, 381)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_ak226")
+
+[node name="Mystery Bag 2" type="Sprite2D" parent="." unique_id=398310577]
+position = Vector2(960, 381)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_ak226")
+
+[node name="Mystery Bag 1" type="Sprite2D" parent="." unique_id=1431642677]
+position = Vector2(578, 381)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("7_ak226")
+
+[node name="Mystery Bag 0" type="Sprite2D" parent="." unique_id=787190442]
+position = Vector2(196, 381)
+scale = Vector2(0.6, 0.6)
 texture = ExtResource("6_72aa2")
 
 [connection signal="pressed" from="Return Button" to="." method="_on_return_button_pressed"]
