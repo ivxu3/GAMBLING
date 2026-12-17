@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="The Goody Goods"
+config/name="Glorious Gacha"
 config/description="the best gambling game of all time"
 run/main_scene="uid://cnvjjixf3sv2t"
 config/features=PackedStringArray("4.6", "Forward Plus")

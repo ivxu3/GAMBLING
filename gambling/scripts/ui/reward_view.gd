@@ -6,6 +6,7 @@ const NAMES = {"C": "Common", "R": "Rare", "E": "Epic", "L": "Legendary", "M": "
 var index : int = 0
 
 func _ready() -> void:
+	index = max(ORDER.find(Global.selected_rarity), 0) # Opens on the rarity that was clicked
 	show_reward()
 
 func show_reward() -> void:
