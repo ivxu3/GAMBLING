@@ -22,4 +22,5 @@ func _on_return_button_pressed() -> void:
 
 func open_character(id: String) -> void:
 	Global.selected_character = id
+	Global.selected_rarity = "C"
 	get_tree().change_scene_to_file("res://scenes/rewards/reward_view.tscn")

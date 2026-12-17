@@ -10,6 +10,8 @@ var collection : Dictionary = {}
 
 var selected_character : String = "" # The character the reward screen is showing
 
+var selected_rarity : String = "C" # The rarity the reward screen opens on
+
 var roll_result : String = ""
 
 var roll_count : int = 1

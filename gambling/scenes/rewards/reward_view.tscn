@@ -3,9 +3,10 @@
 [ext_resource type="Script" uid="uid://dghfkqjkkvisb" path="res://scripts/ui/reward_view.gd" id="1_5xwai"]
 [ext_resource type="Texture2D" uid="uid://qsxe8eml66p" path="res://sprites/characters/hellokitty/hellokitty_C.png" id="2_8ywco"]
 [ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_f4flb"]
-[ext_resource type="FontFile" uid="uid://b55yw04joeqwn" path="res://text/Vanilla Caramel.otf" id="3_vyvhf"]
+[ext_resource type="FontFile" uid="uid://bquyld5vs4rqk" path="res://fonts/Vanilla Caramel.otf" id="3_vyvhf"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ljkg4"]
+font = ExtResource("3_vyvhf")
 font_size = 64
 
 [node name="Rewards Screen" type="Control" unique_id=905670599]
@@ -31,7 +32,7 @@ theme_override_fonts/font = ExtResource("3_vyvhf")
 theme_override_font_sizes/font_size = 32
 text = "Return"
 
-[node name="Back Button" type="Button" parent="." unique_id=2098126126]
+[node name="Back Button" type="Button" parent="." unique_id=434670198]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -72,7 +73,6 @@ offset_right = 43.5
 offset_bottom = 338.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("3_vyvhf")
 text = "???
 ???"
 label_settings = SubResource("LabelSettings_ljkg4")

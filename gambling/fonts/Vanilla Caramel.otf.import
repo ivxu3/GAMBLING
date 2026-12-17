@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://b55yw04joeqwn"
-path="res://.godot/imported/Vanilla Caramel.otf-767f706c676ccbf518537f7c2575f539.fontdata"
+uid="uid://bquyld5vs4rqk"
+path="res://.godot/imported/Vanilla Caramel.otf-af6151f9df589b0cebd8a3201555d7a5.fontdata"
 
 [deps]
 
-source_file="res://text/Vanilla Caramel.otf"
-dest_files=["res://.godot/imported/Vanilla Caramel.otf-767f706c676ccbf518537f7c2575f539.fontdata"]
+source_file="res://fonts/Vanilla Caramel.otf"
+dest_files=["res://.godot/imported/Vanilla Caramel.otf-af6151f9df589b0cebd8a3201555d7a5.fontdata"]
 
 [params]
 

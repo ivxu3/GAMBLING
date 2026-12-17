@@ -2,12 +2,13 @@
 
 [ext_resource type="Script" uid="uid://dja4ofdrmsflo" path="res://scripts/ui/rewards.gd" id="1_fkk8v"]
 [ext_resource type="Texture2D" uid="uid://dsg1dp6eq130m" path="res://sprites/shopfront.png" id="2_pstus"]
-[ext_resource type="FontFile" uid="uid://b55yw04joeqwn" path="res://text/Vanilla Caramel.otf" id="3_5vb3i"]
+[ext_resource type="FontFile" uid="uid://bquyld5vs4rqk" path="res://fonts/Vanilla Caramel.otf" id="3_5vb3i"]
 
-[sub_resource type="Theme" id="Theme_5vb3i"]
+[sub_resource type="Theme" id="Theme_dj58m"]
 default_font = ExtResource("3_5vb3i")
 
 [sub_resource type="LabelSettings" id="LabelSettings_pstus"]
+font = ExtResource("3_5vb3i")
 font_size = 96
 outline_size = 5
 outline_color = Color(0, 0, 0, 1)
@@ -50,7 +51,7 @@ offset_right = 116.0
 offset_bottom = -30.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = SubResource("Theme_5vb3i")
+theme = SubResource("Theme_dj58m")
 theme_override_constants/h_separation = 40
 theme_override_constants/v_separation = 81
 columns = 3
@@ -68,8 +69,7 @@ offset_right = 456.0
 offset_bottom = -333.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_fonts/font = ExtResource("3_5vb3i")
-text = "The Goody Goods"
+text = "Glorious Gacha"
 label_settings = SubResource("LabelSettings_pstus")
 horizontal_alignment = 1
 vertical_alignment = 1
